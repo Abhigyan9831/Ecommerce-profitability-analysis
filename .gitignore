@@ -1,0 +1,21 @@
+# Python and editor clutter
+__pycache__/
+*.pyc
+.env
+.vscode/
+.history/
+.github/modernize/
+
+# Databases
+*.db
+
+# Raw data stays local
+data/raw/
+
+# In data/processed, keep ONLY the final results file
+data/processed/*
+!data/processed/category_profitability.csv
+
+# Scratch scripts
+src/check.py
+src/sql_check.py
